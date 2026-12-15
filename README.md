@@ -17,7 +17,7 @@ Companion project: [taskaudit](https://github.com/tofaramususa/taskaudit), a pre
 | `05-validity` | 5 | taskaudit extended by me: robustness (false negatives), proxy-check rule | Walkthrough done, features merged |
 | `writeups` | all | A 1–2 page note per stage: question, setup, results, surprises, next | One per stage |
 
-Week 6 is the capstone: auditing 20–30 public Terminal-Bench tasks with taskaudit and publishing the findings.
+Full plan: [PLAN.md](PLAN.md). Week 6 is the capstone: auditing 20–30 public Terminal-Bench tasks with taskaudit and publishing the findings.
 
 ## Rules
 
